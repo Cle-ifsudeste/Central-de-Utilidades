@@ -1,24 +1,94 @@
-* { box-sizing: border-box; font-family: Arial, sans-serif; }
-body { margin: 0; background: #f8faff; color: #222; }
-header { background: white; padding: 15px; }
-.topo { max-width: 900px; margin: auto; display: flex; justify-content: space-between; }
-nav a { margin-left: 20px; text-decoration: none; color: #333; }
-nav a:first-child { color: #4a7dff; border-bottom: 2px solid #4a7dff; }
-.apresentacao { max-width: 900px; margin: 30px auto; display: flex; justify-content: space-between; align-items: center; padding: 0 15px; }
-.apresentacao h1 { font-size: 38px; margin: 0; }
-.apresentacao p { color: #555; }
-.linha { width: 60px; height: 5px; background: #a78bfa; border-radius: 10px; margin-top: 10px; }
-.desenho { font-size: 70px; text-align: center; }
-.cards { max-width: 900px; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 15px; }
-.card { background: white; border-radius: 12px; padding: 20px; display: flex; gap: 15px; box-shadow: 0 2px 10px #00000010; }
-.card.azul { border-left: 4px solid #6cb2ff; }
-.card.verde { border-left: 4px solid #4ade80; }
-.card.roxo { border-left: 4px solid #c084fc; }
-.card.laranja { border-left: 4px solid #fbbf24; }
-.icone { font-size: 35px; }
-label { display: block; margin: 8px 0; font-size: 14px; }
-input { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 8px; margin-top: 3px; }
-button { background: #6aa5ff; color: white; border: none; padding: 10px 15px; border-radius: 8px; cursor: pointer; margin-top: 5px; }
-.sobre { text-align: center; color: #777; padding: 20px; }
-footer { text-align: center; padding: 20px; color: #888; font-size: 13px; }
-@media (max-width: 650px) { .cards { grid-template-columns: 1fr; } .apresentacao { flex-direction: column; text-align: center; } }
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Central de Utilidades</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="topo">
+    <span>🧮 <b>Central de Utilidades</b></span>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#ferramentas">Ferramentas</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="apresentacao">
+    <div>
+      <h1>Central de Utilidades</h1>
+      <p>Ferramentas simples e práticas para resolver situações do dia a dia.</p>
+      <div class="linha"></div>
+    </div>
+    <div class="desenho">🧮<br>💰 📊</div>
+  </section>
+
+  <section id="ferramentas" class="cards">
+    <div class="card azul">
+      <div class="icone">%</div>
+      <div>
+        <h3>Calculadora de Descontos</h3>
+        <p>Descubra quanto você economiza em uma compra.</p>
+        <label>Preço: <input type="number" id="preco"></label>
+        <label>Desconto (%): <input type="number" id="desconto"></label>
+        <button onclick="calcularDesconto()">Calcular Desconto ></button>
+        <p id="resDesconto"></p>
+      </div>
+    </div>
+
+    <div class="card verde">
+      <div class="icone">💳</div>
+      <div>
+        <h3>Calculadora de Parcelas</h3>
+        <p>Calcule o valor das parcelas de uma compra.</p>
+        <label>Total: <input type="number" id="total"></label>
+        <label>Parcelas: <input type="number" id="qtdParcelas"></label>
+        <button onclick="calcularParcelas()">Calcular Parcelas ></button>
+        <p id="resParcelas"></p>
+      </div>
+    </div>
+
+    <div class="card roxo">
+      <div class="icone">📊</div>
+      <div>
+        <h3>Simulador de Investimentos</h3>
+        <p>Simule o crescimento de um investimento ao longo do tempo.</p>
+        <label>Inicial: <input type="number" id="inicial"></label>
+        <label>Aporte: <input type="number" id="aporte"></label>
+        <label>Taxa (%): <input type="number" id="taxa"></label>
+        <label>Meses: <input type="number" id="meses"></label>
+        <button onclick="simular()">Simular Investimento ></button>
+        <p id="resSimulador"></p>
+      </div>
+    </div>
+
+    <div class="card laranja">
+      <div class="icone">👥</div>
+      <div>
+        <h3>Divisor de Despesas</h3>
+        <p>Descubra quanto cada pessoa deve pagar em uma conta compartilhada.</p>
+        <label>Despesa 1: <input type="number" id="d1"></label>
+        <label>Despesa 2: <input type="number" id="d2"></label>
+        <label>Despesa 3: <input type="number" id="d3"></label>
+        <label>Pessoas: <input type="number" id="pessoas"></label>
+        <button onclick="dividir()">Dividir Despesas ></button>
+        <p id="resDivisor"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="sobre">
+    <p>Projeto da disciplina de Introdução à Programação - IF Sudeste MG.</p>
+  </section>
+</main>
+
+<footer>© 2026 - Central de Utilidades</footer>
+<script src="script.js"></script>
+</body>
+</html>
