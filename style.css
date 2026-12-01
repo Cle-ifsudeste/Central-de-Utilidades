@@ -43,7 +43,7 @@ footer { text-align: center; padding: 20px; color: #888; font-size: 13px; }
 body, main { margin: 0 !important; padding: 0 !important; }
 .topo { margin: 0 !important; border: none !important; box-shadow: none !important; }
 .apresentacao { margin: 0 !important; border: none !important; box-shadow: none !important; border-radius: 0 !important; }
-.servicos { display: grid !important; grid-template-columns: repeat(4, 1fr) !important; gap: 15px !important; }
+.servicos { display: grid !important; grid-template-columns: repeat(4, 1fr) !important; gap: 15px !important; text-align: center !important;}
 .topo, .apresentacao { border: none !important; }
 .servico, .card, .ferramenta { border: 2px solid #D4AF37 !important; }
 header, main, body { margin: 0 !important; padding: 0 !important; }
