@@ -5,7 +5,7 @@ header { background: white; padding: 15px; }
 nav a { margin-left: 20px; text-decoration: none; color: #333; }
 nav a:first-child { color: #4a7dff; border-bottom: 2px solid #4a7dff; }
 .apresentacao { max-width: none; margin: 0; display: flex; justify-content: space-between; align-items: center; background: #fff3cd; padding: 30px 60px; border-radius: 0; border: none; }
-.apresentacao h1 { font-size: 38px; margin: 0; }
+.apresentacao h1 { font-size: 38px; margin: 0; text-align: center; }
 .apresentacao p { color: #555; }
 .linha { width: 60px; height: 5px; background: #a78bfa; border-radius: 10px; margin-top: 10px; }
 .desenho { font-size: 70px; text-align: center; }
