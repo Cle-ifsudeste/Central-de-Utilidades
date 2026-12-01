@@ -42,3 +42,8 @@ body, main { margin: 0 !important; padding: 0 !important; }
 .servicos { display: grid !important; grid-template-columns: repeat(4, 1fr) !important; gap: 15px !important; }
 .topo, .apresentacao { border: none !important; }
 .servico, .card, .ferramenta { border: 2px solid #D4AF37 !important; }
+header, main, body { margin: 0 !important; padding: 0 !important; }
+.topo { border: none !important; margin: 0 !important; }
+.apresentacao { margin-top: -2px !important; border: none !important; }
+.cards { display: flex !important; flex-wrap: nowrap !important; gap: 15px !important; }
+.card { flex: 1 !important; min-width: 0 !important; }
