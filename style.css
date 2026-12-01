@@ -21,4 +21,8 @@ input { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 8px; m
 button { background: #6aa5ff; color: white; border: none; padding: 10px 15px; border-radius: 8px; cursor: pointer; margin-top: 5px; }
 .sobre { text-align: center; color: #777; padding: 20px; }
 footer { text-align: center; padding: 20px; color: #888; font-size: 13px; }
-@media (max-width: 650px) { .cards { grid-template-columns: 1fr; } .apresentacao { flex-direction: column; text-align: center; } }
+@media (max-width: 650px) { .cards { grid-template-columns: 1fr; } .apresentacao { flex-direction: column; text-align: center; } 
+.hero-imagens { text-align: center; font-size: 70px; line-height: 1.2; }
+.img-cima { font-size: 70px; }
+.img-baixo { font-size: 70px; }
+                          }
