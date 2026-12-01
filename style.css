@@ -1,10 +1,10 @@
 * { box-sizing: border-box; font-family: Arial, sans-serif; }
 body { margin: 0; font-family: Arial, sans-serif; background: #f3f4f6; color: #333; }
 header { background: white; padding: 15px; }
-.topo { display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background: #fff3cd; border-bottom: none; margin: 0; }
+.topo { display: flex; justify-content: space-between; align-items: center; padding: 10px 60px; background: #fff3cd; border-bottom: none; margin: 0; }
 nav a { margin-left: 20px; text-decoration: none; color: #333; }
 nav a:first-child { color: #4a7dff; border-bottom: 2px solid #4a7dff; }
-.apresentacao { max-width: 900px; margin: 30px auto; display: flex; justify-content: space-between; align-items: center; background: #fff3cd; padding: 30px; border-radius: 20px; border: 2px solid #f59e0b; }
+.apresentacao { max-width: none; margin: 0; display: flex; justify-content: space-between; align-items: center; background: #fff3cd; padding: 30px 60px; border-radius: 0; border: none; }
 .apresentacao h1 { font-size: 38px; margin: 0; }
 .apresentacao p { color: #555; }
 .linha { width: 60px; height: 5px; background: #a78bfa; border-radius: 10px; margin-top: 10px; }
@@ -22,7 +22,7 @@ button { background: #6aa5ff; color: white; border: none; padding: 10px 15px; bo
 .sobre { text-align: center; color: #777; padding: 20px; }
 footer { text-align: center; padding: 20px; color: #888; font-size: 13px; }
 @media (max-width: 650px) { .cards { grid-template-columns: 1fr; } .apresentacao { flex-direction: column; text-align: center; } 
-.hero-imagens { text-align: center; font-size: 110px; line-height: 1.2; }
-.img-cima { font-size: 110px; }
-.img-baixo { font-size: 110px; }
+.hero-imagens { text-align: center; font-size: 130px; line-height: 1.2; }
+.img-cima { font-size: 130px; }
+.img-baixo { font-size: 130px; }
                           }
