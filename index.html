@@ -1,45 +1,24 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<title>Central de Utilidades</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<h1>Central de Utilidades</h1>
-<p>Projeto Integrador - 2ª Etapa - Clemilda Borges</p>
-
-<h2>1 - Calculadora de Descontos</h2>
-Preço: <input type="number" id="preco"><br>
-Desconto %: <input type="number" id="desconto"><br>
-<button onclick="calcularDesconto()">Calcular</button>
-<p id="resultadoDesconto"></p>
-
-<h2>2 - Calculadora de Parcelas</h2>
-Valor total: <input type="number" id="totalParcelas"><br>
-Nº de parcelas: <input type="number" id="numParcelas"><br>
-<button onclick="calcularParcelas()">Calcular</button>
-<p id="resultadoParcelas"></p>
-
-<h2>3 - Simulador de Investimentos</h2>
-Valor inicial: <input type="number" id="valorInicial"><br>
-Aporte mensal: <input type="number" id="aporte"><br>
-Taxa % ao mês: <input type="number" id="taxa"><br>
-Meses: <input type="number" id="meses"><br>
-<button onclick="simularInvestimento()">Simular</button>
-<p id="resultadoInvestimento"></p>
-
-<h2>4 - Divisor de Despesas</h2>
-Despesa 1: <input type="number" id="despesa1"><br>
-Despesa 2: <input type="number" id="despesa2"><br>
-Despesa 3: <input type="number" id="despesa3"><br>
-Nº de pessoas: <input type="number" id="numPessoas"><br>
-<button onclick="dividirDespesas()">Dividir</button>
-<p id="resultadoDivisor"></p>
-
-<h2>Histórico</h2>
-<div id="historico"></div>
-
-<script src="script.js"></script>
-</body>
-</html>
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { margin: 0; background: #f8faff; color: #222; }
+header { background: white; padding: 15px; }
+.topo { max-width: 900px; margin: auto; display: flex; justify-content: space-between; }
+nav a { margin-left: 20px; text-decoration: none; color: #333; }
+nav a:first-child { color: #4a7dff; border-bottom: 2px solid #4a7dff; }
+.apresentacao { max-width: 900px; margin: 30px auto; display: flex; justify-content: space-between; align-items: center; padding: 0 15px; }
+.apresentacao h1 { font-size: 38px; margin: 0; }
+.apresentacao p { color: #555; }
+.linha { width: 60px; height: 5px; background: #a78bfa; border-radius: 10px; margin-top: 10px; }
+.desenho { font-size: 70px; text-align: center; }
+.cards { max-width: 900px; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 15px; }
+.card { background: white; border-radius: 12px; padding: 20px; display: flex; gap: 15px; box-shadow: 0 2px 10px #00000010; }
+.card.azul { border-left: 4px solid #6cb2ff; }
+.card.verde { border-left: 4px solid #4ade80; }
+.card.roxo { border-left: 4px solid #c084fc; }
+.card.laranja { border-left: 4px solid #fbbf24; }
+.icone { font-size: 35px; }
+label { display: block; margin: 8px 0; font-size: 14px; }
+input { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 8px; margin-top: 3px; }
+button { background: #6aa5ff; color: white; border: none; padding: 10px 15px; border-radius: 8px; cursor: pointer; margin-top: 5px; }
+.sobre { text-align: center; color: #777; padding: 20px; }
+footer { text-align: center; padding: 20px; color: #888; font-size: 13px; }
+@media (max-width: 650px) { .cards { grid-template-columns: 1fr; } .apresentacao { flex-direction: column; text-align: center; } }
