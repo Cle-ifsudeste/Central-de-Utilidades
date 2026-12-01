@@ -26,3 +26,9 @@ footer { text-align: center; padding: 20px; color: #888; font-size: 13px; }
 .img-cima { font-size: 130px; }
 .img-baixo { font-size: 130px; }
                           }
+
+.topo { margin: 0 !important; border-bottom: none !important; }
+.apresentacao { margin: 0 !important; border-radius: 0 !important; border: none !important; }
+.apresentacao p::after, .apresentacao h1::after { display: none !important; }
+.img-cima { font-size: 180px !important; }
+.img-baixo { font-size: 180px !important; }
