@@ -1,58 +1,153 @@
-* { box-sizing: border-box; font-family: Arial, sans-serif; }
-body { margin: 0; font-family: Arial, sans-serif; color: #333; }
-header { background: white; padding: 15px; }
-.topo { display: flex; justify-content: space-between; align-items: center; padding: 10px 60px; background: #fff3cd; border-bottom: none; margin: 0; }
-nav a { margin-left: 20px; text-decoration: none; color: #333; }
-nav a:first-child { color: #4a7dff; border-bottom: 2px solid #4a7dff; }
-.apresentacao { max-width: none; margin: 0; display: flex; justify-content: space-between; align-items: center; background: #fff3cd; padding: 30px 60px; border-radius: 0; border: none; }
-.apresentacao h1 { font-size: 38px; margin: 0; text-align: center; }
-.apresentacao p { color: #555; }
-.linha { width: 60px; height: 5px; background: #a78bfa; border-radius: 10px; margin-top: 10px; }
-.desenho { font-size: 70px; text-align: center; }
-.cards { max-width: 1400px; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 15px; }
-.card { background: white; border-radius: 12px; padding: 20px; display: flex; gap: 15px; box-shadow: 0 2px 10px #00000010; }
-.card.azul { border-left: 4px solid #fbbf24; }
-.card.verde { border-left: 4px solid #fbbf24; }
-.card.roxo { border-left: 4px solid #fbbf24; }
-.card.laranja { border-left: 4px solid #fbbf24; }
-.icone { font-size: 35px; }
-label { display: block; margin: 8px 0; font-size: 14px; }
-input { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 8px; margin-top: 3px; }
-button { background: #fbbf24; color: white; border: none; padding: 10px 15px; border-radius: 8px; cursor: pointer; margin-top: 5px; }
-.sobre { text-align: left; color: #777; padding: 20px; }
-footer { text-align: center; padding: 20px; color: #888; font-size: 13px; }
-@media (max-width: 650px) { .cards { grid-template-columns: 1fr; } .apresentacao { flex-direction: column; text-align: center; } 
-.hero-imagens { text-align: center; font-size: 130px; line-height: 1.2; }
-.img-cima { font-size: 130px; }
-.img-baixo { font-size: 130px; }
-                           .cards { width: 95% !important; max-width: 1600px !important; margin: 0 auto !important; gap: 15px !important; }
-.card { min-height: auto !important; padding: 20px !important; }
-.card h3 { font-size: 18px !important; line-height: 1.2 !important; }
-.card input { width: 100% !important; box-sizing: border-box !important; }
-                          }
+/* ===== GERAL ===== */
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
 
-.topo { margin: 0 !important; border: none !important; box-shadow: none !important; padding-bottom: 0 !important; }
-.apresentacao { margin: 0 !important; border: none !important; box-shadow: none !important; padding-top: 20px !important; }
-.apresentacao p { border-bottom: none !important; }
-.apresentacao p::after, .apresentacao h1::after, .apresentacao hr, .linha { display: none !important; }
-.apresentacao h1 { font-size: 48px !important; }
-.apresentacao p { font-size: 20px !important; }
-.img-cima { font-size: 100px !important; }
-.img-baixo { font-size: 100px !important; }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
 
-body, main { margin: 0 !important; padding: 0 !important; }
-.topo { margin: 0 !important; border: none !important; box-shadow: none !important; }
-.apresentacao { margin: 0 !important; border: none !important; box-shadow: none !important; border-radius: 0 !important; }
-.servicos { display: grid !important; grid-template-columns: repeat(4, 1fr) !important; gap: 15px !important; text-align: center !important;}
-.topo, .apresentacao { border: none !important; }
-.servico, .card, .ferramenta { border: 2px solid #D4AF37 !important; }
-header, main, body { margin: 0 !important; padding: 0 !important; }
-.topo { border: none !important; margin: 0 !important; }
-.apresentacao { margin-top: -2px !important; border: none !important; }
-.cards { display: flex !important; flex-wrap: nowrap !important; gap: 15px !important; }
-.card { flex: 1 !important; min-width: 0 !important; }
+header {
+    background: white;
+    padding: 12px;
+}
 
-.cards { width: 95% !important; max-width: 1300px !important; margin: 0 auto !important; gap: 15px !important; }
-.card { min-height: auto !important; padding: 20px !important; }
-.card h3 { font-size: 18px !important; line-height: 1.2 !important; }
-.card input { width: 100% !important; box-sizing: border-box !important; }
+/* ===== TOPO ===== */
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 60px;
+    background: #fff3cd;
+    border-bottom: 1px solid #eee;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+}
+
+nav a:first-child {
+    color: #0a7dff;
+    border-bottom: 2px solid #0a7dff;
+}
+
+/* ===== APRESENTAÇÃO ===== */
+.apresentacao {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 20px;
+}
+
+.apresentacao h1 {
+    font-size: 30px;
+    margin: 0;
+    text-align: center;
+}
+
+.apresentacao p {
+    color: #555;
+}
+
+.linha {
+    width: 60px;
+    height: 5px;
+    background: #0a7bfa;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.desenho {
+    font-size: 70px;
+    text-align: center;
+}
+
+/* ===== CARDS ===== */
+.cards {
+    max-width: 1400px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 15px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    gap: 15px;
+    box-shadow: 0 2px 10px #00000010;
+}
+
+.card.azul { border-left: 4px solid #ffbf24; }
+.card.verde { border-left: 4px solid #0bbf24; }
+.card.roxo { border-left: 4px solid #ffbf24; }
+.card.laranja { border-left: 4px solid #ffbf24; }
+
+.icone {
+    font-size: 35px;
+}
+
+label {
+    display: block;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 3px;
+}
+
+button {
+    background: #0bbf24;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.sobre {
+    text-align: left;
+    color: #777;
+    padding: 20px;
+}
+
+/* ===== RODAPÉ ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #888;
+    font-size: 13px;
+}
+
+/* ===== CELULAR ===== */
+@media (max-width: 650px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .apresentacao {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .topo {
+        padding: 10px 20px;
+    }
+}
