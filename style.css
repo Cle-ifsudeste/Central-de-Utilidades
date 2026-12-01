@@ -27,8 +27,11 @@ footer { text-align: center; padding: 20px; color: #888; font-size: 13px; }
 .img-baixo { font-size: 130px; }
                           }
 
-.topo { margin: 0 !important; border-bottom: none !important; }
-.apresentacao { margin: 0 !important; border-radius: 0 !important; border: none !important; }
-.apresentacao p::after, .apresentacao h1::after { display: none !important; }
-.img-cima { font-size: 180px !important; }
-.img-baixo { font-size: 180px !important; }
+.topo { margin: 0 !important; border: none !important; box-shadow: none !important; padding-bottom: 0 !important; }
+.apresentacao { margin: 0 !important; border: none !important; box-shadow: none !important; padding-top: 20px !important; }
+.apresentacao p { border-bottom: none !important; }
+.apresentacao p::after, .apresentacao h1::after, .apresentacao hr, .linha { display: none !important; }
+.apresentacao h1 { font-size: 48px !important; }
+.apresentacao p { font-size: 20px !important; }
+.img-cima { font-size: 150px !important; }
+.img-baixo { font-size: 150px !important; }
