@@ -1,28 +1,45 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <title>Central de Utilidades</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>Central de Utilidades</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Central de Utilidades</h1>
-    <p>4 ferramentas para ajudar no seu dia a dia: calcular desconto, dividir em parcelas, simular investimento e dividir despesas.</p>
-    <p>Projeto Integrador - 1ª Etapa - Clemilda Borges</p>
- <div>
+<h1>Central de Utilidades</h1>
+<p>Projeto Integrador - 2ª Etapa - Clemilda Borges</p>
+
 <h2>1 - Calculadora de Descontos</h2>
+Preço: <input type="number" id="preco"><br>
+Desconto %: <input type="number" id="desconto"><br>
 <button onclick="calcularDesconto()">Calcular</button>
+<p id="resultadoDesconto"></p>
 
 <h2>2 - Calculadora de Parcelas</h2>
+Valor total: <input type="number" id="totalParcelas"><br>
+Nº de parcelas: <input type="number" id="numParcelas"><br>
 <button onclick="calcularParcelas()">Calcular</button>
+<p id="resultadoParcelas"></p>
 
 <h2>3 - Simulador de Investimentos</h2>
+Valor inicial: <input type="number" id="valorInicial"><br>
+Aporte mensal: <input type="number" id="aporte"><br>
+Taxa % ao mês: <input type="number" id="taxa"><br>
+Meses: <input type="number" id="meses"><br>
 <button onclick="simularInvestimento()">Simular</button>
+<p id="resultadoInvestimento"></p>
 
 <h2>4 - Divisor de Despesas</h2>
+Despesa 1: <input type="number" id="despesa1"><br>
+Despesa 2: <input type="number" id="despesa2"><br>
+Despesa 3: <input type="number" id="despesa3"><br>
+Nº de pessoas: <input type="number" id="numPessoas"><br>
 <button onclick="dividirDespesas()">Dividir</button>
-</div>
+<p id="resultadoDivisor"></p>
 
-    <script src="script.js"></script>
+<h2>Histórico</h2>
+<div id="historico"></div>
+
+<script src="script.js"></script>
 </body>
 </html>
