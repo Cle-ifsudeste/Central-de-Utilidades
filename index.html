@@ -7,7 +7,6 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <header>
   <div class="topo">
     <span>🧮 <b>Central de Utilidades</b></span>
@@ -18,7 +17,6 @@
     </nav>
   </div>
 </header>
-
 <main id="inicio">
   <section class="apresentacao">
     <div>
@@ -28,66 +26,46 @@
     </div>
     <div class="desenho">🧮<br>💰 📊</div>
   </section>
-
   <section id="ferramentas" class="cards">
-    <div class="card azul">
-      <div class="icone">%</div>
-      <div>
-        <h3>Calculadora de Descontos</h3>
-        <p>Descubra quanto você economiza em uma compra.</p>
-        <label>Preço: <input type="number" id="preco"></label>
-        <label>Desconto (%): <input type="number" id="desconto"></label>
-        <button onclick="calcularDesconto()">Calcular Desconto ></button>
-        <p id="resDesconto"></p>
-      </div>
-    </div>
-
-    <div class="card verde">
-      <div class="icone">💳</div>
-      <div>
-        <h3>Calculadora de Parcelas</h3>
-        <p>Calcule o valor das parcelas de uma compra.</p>
-        <label>Total: <input type="number" id="total"></label>
-        <label>Parcelas: <input type="number" id="qtdParcelas"></label>
-        <button onclick="calcularParcelas()">Calcular Parcelas ></button>
-        <p id="resParcelas"></p>
-      </div>
-    </div>
-
-    <div class="card roxo">
-      <div class="icone">📊</div>
-      <div>
-        <h3>Simulador de Investimentos</h3>
-        <p>Simule o crescimento de um investimento ao longo do tempo.</p>
-        <label>Inicial: <input type="number" id="inicial"></label>
-        <label>Aporte: <input type="number" id="aporte"></label>
-        <label>Taxa (%): <input type="number" id="taxa"></label>
-        <label>Meses: <input type="number" id="meses"></label>
-        <button onclick="simular()">Simular Investimento ></button>
-        <p id="resSimulador"></p>
-      </div>
-    </div>
-
-    <div class="card laranja">
-      <div class="icone">👥</div>
-      <div>
-        <h3>Divisor de Despesas</h3>
-        <p>Descubra quanto cada pessoa deve pagar em uma conta compartilhada.</p>
-        <label>Despesa 1: <input type="number" id="d1"></label>
-        <label>Despesa 2: <input type="number" id="d2"></label>
-        <label>Despesa 3: <input type="number" id="d3"></label>
-        <label>Pessoas: <input type="number" id="pessoas"></label>
-        <button onclick="dividir()">Dividir Despesas ></button>
-        <p id="resDivisor"></p>
-      </div>
-    </div>
+    <div class="card azul"><div class="icone">%</div><div>
+      <h3>Calculadora de Descontos</h3>
+      <p>Descubra quanto você economiza em uma compra.</p>
+      <label>Preço: <input type="number" id="preco"></label>
+      <label>Desconto (%): <input type="number" id="desconto"></label>
+      <button onclick="calcularDesconto()">Calcular Desconto ></button>
+      <p id="resDesconto"></p>
+    </div></div>
+    <div class="card verde"><div class="icone">💳</div><div>
+      <h3>Calculadora de Parcelas</h3>
+      <p>Calcule o valor das parcelas de uma compra.</p>
+      <label>Total: <input type="number" id="total"></label>
+      <label>Parcelas: <input type="number" id="qtdParcelas"></label>
+      <button onclick="calcularParcelas()">Calcular Parcelas ></button>
+      <p id="resParcelas"></p>
+    </div></div>
+    <div class="card roxo"><div class="icone">📊</div><div>
+      <h3>Simulador de Investimentos</h3>
+      <p>Simule o crescimento de um investimento ao longo do tempo.</p>
+      <label>Inicial: <input type="number" id="inicial"></label>
+      <label>Aporte: <input type="number" id="aporte"></label>
+      <label>Taxa (%): <input type="number" id="taxa"></label>
+      <label>Meses: <input type="number" id="meses"></label>
+      <button onclick="simular()">Simular Investimento ></button>
+      <p id="resSimulador"></p>
+    </div></div>
+    <div class="card laranja"><div class="icone">👥</div><div>
+      <h3>Divisor de Despesas</h3>
+      <p>Descubra quanto cada pessoa deve pagar.</p>
+      <label>Despesa 1: <input type="number" id="d1"></label>
+      <label>Despesa 2: <input type="number" id="d2"></label>
+      <label>Despesa 3: <input type="number" id="d3"></label>
+      <label>Pessoas: <input type="number" id="pessoas"></label>
+      <button onclick="dividir()">Dividir Despesas ></button>
+      <p id="resDivisor"></p>
+    </div></div>
   </section>
-
-  <section id="sobre" class="sobre">
-    <p>Projeto da disciplina de Introdução à Programação - IF Sudeste MG.</p>
-  </section>
+  <section id="sobre" class="sobre"><p>Projeto da disciplina de Introdução à Programação - IF Sudeste MG.</p></section>
 </main>
-
 <footer>© 2026 - Central de Utilidades</footer>
 <script src="script.js"></script>
 </body>
