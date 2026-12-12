@@ -80,3 +80,54 @@ function dividirDespesas() {
   document.getElementById("resultadoDivisor").innerHTML = calculo.resultado;
   mostrarHistorico();
 }
+// === ETAPA 1 - Requisitos que faltavam ===
+
+// Função com parâmetros e retorno - Desconto
+function calcularPrecoFinal(preco, percentual) {
+  let economizado = preco * percentual / 100;
+  return preco - economizado;
+}
+
+// Função com parâmetros e retorno - Parcela
+function calcularParcela(valorTotal, quantidade) {
+  if (quantidade <= 0) {
+    return 0;
+  } else {
+    return valorTotal / quantidade;
+  }
+}
+
+// Exemplo com do...while e switch - Menu Etapa 1
+function iniciarCentralEtapa1() {
+  let opcao = prompt("CENTRAL DE UTILIDADES\n1-Desconto\n2-Parcelas\n3-Investimento\n4-Despesas\nDigite 1 a 4:");
+  switch(opcao) {
+    case "1":
+      let p = Number(prompt("Preço:"));
+      let d = Number(prompt("Desconto %:"));
+      if (p <= 0 || d < 0 || d > 100) {
+        alert("Dados inválidos!");
+      } else {
+        alert("Preço final: R$ " + calcularPrecoFinal(p, d).toFixed(2));
+      }
+      break;
+    case "2":
+      let v = Number(prompt("Valor total:"));
+      let q = Number(prompt("Parcelas:"));
+      if (q <= 0) { alert("Parcelas inválidas!"); }
+      else { alert("Cada parcela: R$ " + calcularParcela(v, q).toFixed(2)); }
+      break;
+    case "4":
+      let total = 0; let valor;
+      do {
+        valor = Number(prompt("Despesa (0 para encerrar):"));
+        if (valor > 0) { total += valor; }
+      } while (valor !== 0);
+      let pessoas = Number(prompt("Quantas pessoas?"));
+      if (pessoas <= 0) { alert("Pessoas inválidas!"); }
+      else { alert("Total: R$ " + total + " - Cada um: R$ " + (total/pessoas).toFixed(2)); }
+      break;
+    default:
+      alert("Opção inválida!");
+      break;
+  }
+}
